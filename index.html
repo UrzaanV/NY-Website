@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160e25">
+  <meta name="description" content="A little New Year love letter, made for you.">
+  <title>Happy New Year, My Love</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <canvas id="celebration" aria-hidden="true"></canvas>
+  <div class="page">
+    <header class="header">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">♥</span> For you, always</div>
+      <span class="header-note"><span class="tiny-star" aria-hidden="true">✦</span> A New Year love letter</span>
+    </header>
+    <main class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="line"></span> A midnight wish · 2027</p>
+        <h1>Happy New Year,<br><em>my love.</em></h1>
+        <p class="intro">As a new year begins, my favorite wish is still you. I love you more than words can say, and I miss you so much today.</p>
+        <div class="actions">
+          <button class="primary" id="open-letter" type="button"><span aria-hidden="true">♡</span> Open your letter</button>
+          <button class="secondary" id="fireworks" type="button"><span aria-hidden="true">✦</span> Celebrate</button>
+        </div>
+        <p class="celebration-message" id="celebration-message" role="status"></p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="halo"></div>
+        <svg class="heart-art" viewBox="0 0 540 540" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#fff0d9"/>
+              <stop offset=".28" stop-color="#ff9ed5"/>
+              <stop offset=".62" stop-color="#ed55aa"/>
+              <stop offset="1" stop-color="#a77aff"/>
+            </linearGradient>
+            <radialGradient id="glass" cx=".32" cy=".22" r=".85">
+              <stop stop-color="#ffd3e6" stop-opacity=".85"/>
+              <stop offset=".28" stop-color="#ff71b7" stop-opacity=".7"/>
+              <stop offset=".65" stop-color="#a43491" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#492462" stop-opacity=".85"/>
+            </radialGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="7"/>
+            </filter>
+            <path id="heart-shape" d="M210 110 C155 20 34 58 43 165 C50 235 137 307 210 365 C283 307 370 235 377 165 C386 58 265 20 210 110 Z"/>
+            <path id="spark" d="M0 -12 Q2 -2 11 0 Q2 2 0 12 Q-2 2 -11 0 Q-2 -2 0 -12Z"/>
+          </defs>
+          <g class="orbits" fill="none" stroke="#f5a7db">
+            <ellipse cx="270" cy="270" rx="248" ry="110" transform="rotate(-27 270 270)" stroke-opacity=".35"/>
+            <ellipse cx="270" cy="270" rx="242" ry="151" transform="rotate(30 270 270)" stroke-opacity=".22" stroke-dasharray="3 8"/>
+          </g>
+          <g class="heart-float" transform="translate(60 52)">
+            <use href="#heart-shape" fill="none" stroke="#ff69b8" stroke-width="16" filter="url(#glow)" opacity=".85"/>
+            <use href="#heart-shape" fill="url(#glass)" stroke="url(#rim)" stroke-width="3"/>
+            <g id="contours" fill="none" stroke="url(#rim)" stroke-width="1.15" opacity=".55"></g>
+            <path d="M59 148 C63 100 113 75 151 90" fill="none" stroke="#ffe5ed" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+          </g>
+          <g class="sparkles" fill="#ffe1c5">
+            <use href="#spark" x="92" y="117"/>
+            <use href="#spark" x="455" y="197" transform="translate(91 39) scale(.8)"/>
+            <use href="#spark" x="136" y="404" transform="translate(54 161) scale(.6)"/>
+            <circle cx="423" cy="370" r="3"/>
+            <circle cx="107" cy="279" r="2"/>
+            <circle cx="356" cy="77" r="2.5"/>
+          </g>
+        </svg>
+      </div>
+    </main>
+    <footer class="footer"><span>Made with love <span aria-hidden="true">♥</span></span><span>Here’s to us · 2027</span></footer>
+  </div>
+  <dialog id="letter" aria-labelledby="letter-title">
+    <div class="letter-inner">
+      <button class="close" id="close-letter" type="button" aria-label="Close letter">×</button>
+      <p class="eyebrow">A letter for you</p>
+      <h2 id="letter-title">My love,</h2>
+      <p>Happy New Year, sweetheart. I wish I could be beside you right now, holding your hand and watching the sky light up together. I miss your smile, your voice, and the little moments that make everything feel warmer. Thank you for being my comfort, my happiness, and my favorite person. No matter how far apart we are tonight, you’re right here in my heart. I love you more than I can put into words, and I can’t wait to make more beautiful memories with you this year.</p>
+      <p class="signature">Forever yours <span aria-hidden="true">♥</span></p>
+    </div>
+  </dialog>
+</body>
+</html>
